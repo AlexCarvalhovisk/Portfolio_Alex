@@ -34,7 +34,7 @@
       </ul>
     </nav>
 
-    <!-- ÚNICO BOTÃO DE CURRÍCULO -->
+    <!-- BOTÃO DE CURRÍCULO -->
     <div class="btn-contato">
       <a href="assets/pdf/AlexCarvalho_dev.pdf" download="Alex-Carvalho-Curriculo.pdf">
         <button type="button">
@@ -134,10 +134,8 @@
             <span>código.</span>
           </h1>
           <p>
-            Desenvolvedor de Software com foco na construção de
-            aplicações, APIs e integrações de sistemas. Possuo
-            experiência com Java, Spring Boot, Angular, SQL e
-            PostgreSQL, além de atuação com análise de requisitos,
+            Desenvolvedor de Software com foco na construção de aplicações, APIs e integrações de sistemas.
+            Possuo experiência com Java, Spring Boot, Angular, SQL e PostgreSQL, além de atuação com análise de requisitos,
             automação de processos, métodos ágeis e soluções para sistemas corporativos.
           </p>
 
@@ -182,7 +180,7 @@
           </h3>
           <p>
             Desenvolvimento de APIs e aplicações backend
-            utilizando Java, Spring Boot, Dart e Flutter.
+            utilizando Java, Spring Boot e Dart.
           </p>
           <div class="tecnologias">
             <span>Java</span>
@@ -190,7 +188,6 @@
             <span>C#</span>
             <span>.Net</span>
             <span>Dart</span>
-            <span>Flutter</span>
           </div>
         </article>
 
@@ -203,11 +200,12 @@
           <p>
             Desenvolvimento de interfaces web responsivas
             e aplicações modernas utilizando Angular,
-            TypeScript, HTML e CSS.
+            TypeScript, Flutter, HTML e CSS.
           </p>
           <div class="tecnologias">
             <span>Angular</span>
             <span>TypeScript</span>
+            <span>Flutter</span>
             <span>HTML</span>
             <span>CSS</span>
           </div>
@@ -260,12 +258,13 @@
   ======================================================== -->
   <section class="tecnologias-section">
     <div class="interface">
-      <span class="sobre-titulo">
+      <!--<span class="sobre-titulo">
         FERRAMENTAS QUE EU TRABALHO
-      </span>
+      </span>-->
       <h2 class="titulo">
         Tecnologias que
-        <span>utilizo.</span>
+        <span>utilizo</span>
+        com freqência.
       </h2>
 
       <div class="tecnologias-lista">
@@ -283,7 +282,6 @@
         <span>PostgreSQL</span>
         <span>MySQL</span>
         <span>MongoDB</span>
-
 
         <span>Git</span>
         <span>GitHub</span>
@@ -458,13 +456,15 @@
           </p>
 
           <p>
-            Minha principal atuação está voltada ao desenvolvimento backend com as ferramentas mais modernas do mercado,
-            com foco na construção de APIs REST, implementação de regras de negócio, integração entre
-            sistemas e desenvolvimento de soluções para ambientes corporativos. Busco escrever código organizado,
-            escalável e de fácil manutenção, utilizando boas práticas de desenvolvimento e ferramentas modernas para
-            aumentar a produtividade e a qualidade das entregas.
+            Sou profissional de Tecnologia da Informação, graduado pelo Instituto Federal do Rio Grande do Sul (IFRS),
+            com experiência em desenvolvimento de software, sustentação de sistemas, investigação e resolução de problemas técnicos,
+            testes de software, integração de APIs e análise de requisitos.
+            Possuo familiaridade com linguagens de programação, frameworks, arquiteturas de software, bancos de dados relacionais,
+            documentação técnica, ferramentas de testes, versionamento de código e metodologias ágeis.
+            Minha trajetória profissional também contempla análise e melhoria de processos de negócio, automação de fluxos de trabalho,
+            sistemas ERP e CRM, análise de dados e acompanhamento de indicadores de desempenho, proporcionando uma visão integrada
+            entre tecnologia e negócio.
           </p>
-
 
           <!-- REDES SOCIAIS -->
           <div class="btn-social">
@@ -479,7 +479,6 @@
                 <i class="bi bi-linkedin"></i>
               </button>
             </a>
-
 
             <a
               href="https://github.com/AlexCarvalhovisk"
@@ -530,14 +529,12 @@
         Envie uma mensagem e vamos conversar.
       </p>
 
-
       <!-- FORMULÁRIO ANGULAR -->
       <form
         #contatoForm="ngForm"
         (ngSubmit)="enviarFormulario(contatoForm)"
         novalidate
       >
-
 
         <!-- NOME -->
         <input
@@ -558,7 +555,6 @@
 
         }
 
-
         <!-- E-MAIL -->
         <input
           type="email"
@@ -578,7 +574,6 @@
 
         }
 
-
         <!-- TELEFONE -->
         <input
           type="tel"
@@ -586,7 +581,6 @@
           placeholder="Digite o seu telefone."
           ngModel
         >
-
 
         <!-- ASSUNTO -->
         <input
@@ -605,7 +599,6 @@
           </small>
 
         }
-
 
         <!-- MENSAGEM -->
         <textarea
@@ -626,7 +619,6 @@
 
         }
 
-
         <!-- STATUS DO ENVIO -->
         @if (mensagemStatus) {
 
@@ -640,7 +632,6 @@
           </div>
 
         }
-
 
         <!-- BOTÃO ENVIAR -->
         <div class="btn-enviar">
@@ -684,7 +675,6 @@
 
     <div class="footer-conteudo">
 
-
       <!-- LOGO -->
       <div class="logo">
 
@@ -702,17 +692,14 @@
 
       </div>
 
-
       <!-- DESCRIÇÃO -->
       <p>
         Desenvolvedor de Software focado na criação
         de soluções através da tecnologia.
       </p>
 
-
       <!-- LINKS -->
       <div class="footer-links">
-
 
         <!-- E-MAIL -->
         <a
@@ -721,7 +708,6 @@
           <i class="bi bi-envelope"></i>
           E-mail
         </a>
-
 
         <!-- GITHUB -->
         <a
@@ -733,7 +719,6 @@
           GitHub
         </a>
 
-
         <!-- LINKEDIN -->
         <a
           href="https://www.linkedin.com/in/alexcarvalhovisk/"
@@ -743,7 +728,6 @@
           <i class="bi bi-linkedin"></i>
           LinkedIn
         </a>
-
 
         <!-- WHATSAPP -->
         <a
@@ -759,7 +743,6 @@
       </div>
 
     </div>
-
 
     <!-- COPYRIGHT -->
     <div class="footer-copy">
